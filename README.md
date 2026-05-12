@@ -74,12 +74,6 @@ The structure is designed with aluminum profiles and specialized components to e
 
 ---
 
-## 💻 Software
-This project utilizes the official codebase provided by NASA JPL. For detailed installation and configuration instructions, please visit the official repository.
-
-* **Official Repository**: [nasa-jpl/osr-rover-code](https://github.com/nasa-jpl/osr-rover-code)
-
----
 
 ## 📄 License
 This project follows the NASA JPL Open Source Rover guidelines. All software and hardware designs are subject to the original licenses provided by the creators.
