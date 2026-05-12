@@ -27,37 +27,50 @@ The core PCB manages power distribution and high-level communication.
 | **Bus Regulators** | Dedicated 5V (motor power) and 12V bus regulators for system stability. |
 
 <p align="center">
-  <img src="/figure/PCB1.jpg" width="80%" alt="PCB Front Detail">
+  <img src="figure/PCB1.jpg" width="80%" alt="PCB Front Detail">
 </p>
 
 ### 2. Connectivity & Interface
 The top-side interface facilitates easy connection to the main processing unit (e.g., Jetson Nano or Raspberry Pi).
 
-* **Motor & Servo Headers**: Support for 6x drive motor headers and 4x steering servo headers.
-* **Safety & Power**: Includes a dedicated fuse holder and power headers for secure battery integration.
-* **Status Indicators**: Features an LED array (U5) for visual system diagnostics.
+| Interface | Description |
+| :--- | :--- |
+| **Motor & Servo Headers** | Support for 6x drive motor headers and 4x steering servo headers. |
+| **Safety & Power** | Includes a dedicated fuse holder and power headers for secure battery integration. |
+| **Status Indicators** | Features an LED array (U5) for visual system diagnostics. |
 
 <p align="center">
-  <img src="/figure/PCB2.jpg" width="80%" alt="PCB Header Interface">
+  <img src="figure/PCB2.png" width="80%" alt="PCB Header Interface">
 </p>
 
 ---
 
-## 📸 Media & Performance
+## 🏎 Mobility Demonstration
+
+### Software & Control Logic
+The LandRover operates using the NASA OSR software stack, which translates coordinate-based movement commands into individual wheel speeds and steering angles.
+
+* **Kinematics**: Uses Ackermann steering geometry to ensure all wheels follow a common center point during turns, reducing tire scrub.
+* **Communication**: The software communicates with the Roboclaw motor controllers over a serial bus using a packet-based protocol.
+* **Control Input**: Support for gamepads (PS4/Xbox) and autonomous navigation through ROS-based nodes.
+
+### Performance Test
+Testing the steering alignment and basic mobility in an indoor environment.
+
+<p align="center">
+  <img src="figure/move.gif" width="60%" alt="Rover Mobility Test" />
+</p>
+
+---
+
+## 📸 Media
 
 ### Rover Assembly
 The structure is designed with aluminum profiles and specialized components to ensure a lightweight yet rigid chassis, optimized for high-performance mobility.
 
 <p align="center">
-  <img src="/figure/figure1.jpg" width="45%" alt="Rover Front View" />
-  <img src="/figure/figure2.jpg" width="45%" alt="Rover Top View" />
-</p>
-
-### Mobility Demonstration
-Testing the steering alignment and basic mobility in an indoor environment.
-
-<p align="center">
-  <img src="/figure/move.gif" width="60%" alt="Rover Mobility Test" />
+  <img src="figure/figure1.jpg" width="45%" alt="Rover Front View" />
+  <img src="figure/figure2.jpg" width="45%" alt="Rover Top View" />
 </p>
 
 ---
