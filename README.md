@@ -27,7 +27,7 @@ The core PCB manages power distribution and high-level communication.
 | **Bus Regulators** | Dedicated 5V (motor power) and 12V bus regulators for system stability. |
 
 <p align="center">
-  <img src="Slide1.jpg" width="80%" alt="PCB Front Detail">
+  <img src="LandRover/figure/PCB1.jpg" width="80%" alt="PCB Front Detail">
 </p>
 
 ### 2. Connectivity & Interface
@@ -38,7 +38,7 @@ The top-side interface facilitates easy connection to the main processing unit (
 * **Status Indicators**: Features an LED array (U5) for visual system diagnostics.
 
 <p align="center">
-  <img src="Slide2.jpg" width="80%" alt="PCB Header Interface">
+  <img src="/LandRover/figure/PCB2.jpg" width="80%" alt="PCB Header Interface">
 </p>
 
 ---
@@ -49,15 +49,15 @@ The top-side interface facilitates easy connection to the main processing unit (
 The structure is designed with aluminum profiles and specialized components to ensure a lightweight yet rigid chassis, optimized for high-performance mobility.
 
 <p align="center">
-  <img src="KakaoTalk_20260512_211731037.jpg" width="45%" alt="Rover Front View" />
-  <img src="KakaoTalk_20260512_211823364.jpg" width="45%" alt="Rover Top View" />
+  <img src="/LandRover/figure/figure1.jpg" width="45%" alt="Rover Front View" />
+  <img src="/LandRover/figure/figure2.jpg" width="45%" alt="Rover Top View" />
 </p>
 
 ### Mobility Demonstration
 Testing the steering alignment and basic mobility in an indoor environment.
 
 <p align="center">
-  <img src="KakaoTalk_20260512_213228592.gif" width="60%" alt="Rover Mobility Test" />
+  <img src="/LandRover/figure/move.gif" width="60%" alt="Rover Mobility Test" />
 </p>
 
 ---
