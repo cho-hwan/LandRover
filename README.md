@@ -1,4 +1,4 @@
-# LandRover (Based on NASA Open Source Rover)
+# 🛰️ LandRover
 
 Welcome to the **LandRover** repository. This project is built upon the **NASA JPL Open Source Rover (OSR)** design, adapted for ground-based navigation and hardware-software interface research.
 
