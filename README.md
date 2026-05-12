@@ -8,8 +8,7 @@ Welcome to the **LandRover** repository. This project is built upon the **NASA J
 
 LandRover leverages the proven mechanical architecture of Mars rovers to explore terrestrial environments. The project focuses on integrating robust power management with real-time motor control systems.
 
-* **Base Design**: NASA JPL Open Source Rover (OSR)
-* **Software Stack**: Powered by [NASA OSR Rover Code](https://github.com/nasa-jpl/osr-rover-code)
+* **Base Design**: NASA JPL Open Source Rover(OSR)
 * **Locomotion**: 6-wheel independent drive with a Rocker-Bogie suspension system.
 
 ---
